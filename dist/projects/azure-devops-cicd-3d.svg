@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111b2a"/><stop offset="1" stop-color="#080e18"/></linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#17243a"/><stop offset="1" stop-color="#101827"/></linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#93baff"/><stop offset="1" stop-color="#5577b3"/></linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="16" stdDeviation="16" flood-color="#02050a" flood-opacity=".65"/></filter>
+  </defs>
+  <rect width="1200" height="675" rx="18" fill="url(#bg)"/>
+  <g stroke="#26364d" stroke-width="1" opacity=".38"><path d="M0 112H1200M0 224H1200M0 336H1200M0 448H1200M0 560H1200M150 0V675M300 0V675M450 0V675M600 0V675M750 0V675M900 0V675M1050 0V675"/></g>
+  <text x="68" y="75" fill="#edf4ff" font-family="Arial, sans-serif" font-size="31" font-weight="700">AZURE DEVOPS CI/CD PIPELINE</text>
+  <text x="68" y="103" fill="#8596af" font-family="Arial, sans-serif" font-size="14" letter-spacing="3">CHANGE DETECTION · TESTING · ARTIFACTS · STAGING</text>
+
+  <g transform="translate(66 150)" filter="url(#shadow)">
+    <rect width="1068" height="430" rx="14" fill="#0b111b" stroke="#34485f"/>
+    <rect x="0" y="0" width="1068" height="48" rx="14" fill="#111927"/><text x="24" y="31" fill="#cbd7e8" font-family="Arial" font-size="13" font-weight="700">qandeelshoukat / SmartRetail</text>
+    <circle cx="1008" cy="24" r="5" fill="#57c3a5"/><text x="1022" y="29" fill="#87a0b8" font-family="Arial" font-size="11">Running</text>
+
+    <g transform="translate(24 76)">
+      <g><rect width="300" height="112" rx="9" fill="url(#panel)" stroke="#415a7a"/><circle cx="34" cy="34" r="16" fill="#63c69b"/><path d="M27 34l5 5 10-12" fill="none" stroke="#08150f" stroke-width="3"/><text x="62" y="31" fill="#edf4ff" font-family="Arial" font-size="15" font-weight="700">Detect Changed Services</text><text x="62" y="53" fill="#8da0b8" font-family="Arial" font-size="12">Inventory · Order · Notification</text><text x="62" y="76" fill="#79aaff" font-family="Arial" font-size="11">CHANGED ONLY</text><text x="270" y="100" fill="#71859e" font-family="Arial" font-size="10" text-anchor="end">SUCCESS</text></g>
+      <path d="M300 56H356" stroke="#79aaff" stroke-width="4"/><circle cx="356" cy="56" r="7" fill="#79aaff"/>
+
+      <g transform="translate(356 0)"><rect width="300" height="112" rx="9" fill="url(#panel)" stroke="#415a7a"/><circle cx="34" cy="34" r="16" fill="#63c69b"/><text x="62" y="31" fill="#edf4ff" font-family="Arial" font-size="15" font-weight="700">Build &amp; Test</text><text x="62" y="53" fill="#8da0b8" font-family="Arial" font-size="12">Restore · Cache · Unit Tests</text><text x="62" y="76" fill="#79aaff" font-family="Arial" font-size="11">3 SERVICE TYPES</text><text x="270" y="100" fill="#71859e" font-family="Arial" font-size="10" text-anchor="end">SUCCESS</text></g>
+      <path d="M656 56H712" stroke="#79aaff" stroke-width="4"/><circle cx="712" cy="56" r="7" fill="#79aaff"/>
+
+      <g transform="translate(712 0)"><rect width="300" height="112" rx="9" fill="url(#panel)" stroke="#415a7a"/><circle cx="34" cy="34" r="16" fill="#63c69b"/><text x="62" y="31" fill="#edf4ff" font-family="Arial" font-size="15" font-weight="700">Security &amp; Artifacts</text><text x="62" y="53" fill="#8da0b8" font-family="Arial" font-size="12">Scan · Coverage · Publish</text><text x="62" y="76" fill="#79aaff" font-family="Arial" font-size="11">TRACEABLE OUTPUT</text><text x="270" y="100" fill="#71859e" font-family="Arial" font-size="10" text-anchor="end">SUCCESS</text></g>
+    </g>
+
+    <g transform="translate(24 220)"><rect width="1012" height="174" rx="10" fill="#101826" stroke="#2d4058"/><text x="24" y="34" fill="#a9c5ee" font-family="Arial" font-size="13" font-weight="700">REUSABLE BUILD TEMPLATE</text>
+      <g transform="translate(24 58)"><rect width="210" height="92" rx="9" fill="#17253a" stroke="#4d6791"/><circle cx="32" cy="38" r="15" fill="url(#blue)"/><text x="58" y="34" fill="#edf4ff" font-family="Arial" font-size="14" font-weight="700">Inventory</text><text x="58" y="56" fill="#8fa2bc" font-family="Arial" font-size="12">Node.js</text><text x="58" y="76" fill="#79aaff" font-family="Arial" font-size="11">npm test</text></g>
+      <g transform="translate(250 58)"><rect width="210" height="92" rx="9" fill="#17253a" stroke="#4d6791"/><circle cx="32" cy="38" r="15" fill="#5874a3"/><text x="58" y="34" fill="#edf4ff" font-family="Arial" font-size="14" font-weight="700">Order</text><text x="58" y="56" fill="#8fa2bc" font-family="Arial" font-size="12">.NET / C#</text><text x="58" y="76" fill="#79aaff" font-family="Arial" font-size="11">dotnet test</text></g>
+      <g transform="translate(476 58)"><rect width="210" height="92" rx="9" fill="#17253a" stroke="#4d6791"/><circle cx="32" cy="38" r="15" fill="#3e5e86"/><text x="58" y="34" fill="#edf4ff" font-family="Arial" font-size="14" font-weight="700">Notification</text><text x="58" y="56" fill="#8fa2bc" font-family="Arial" font-size="12">Python</text><text x="58" y="76" fill="#79aaff" font-family="Arial" font-size="11">pytest --cov</text></g>
+      <g transform="translate(702 58)"><rect width="286" height="92" rx="9" fill="#17253a" stroke="#4d6791"/><circle cx="32" cy="38" r="15" fill="#63c69b"/><text x="58" y="34" fill="#edf4ff" font-family="Arial" font-size="14" font-weight="700">Self-Hosted Agent</text><text x="58" y="56" fill="#8fa2bc" font-family="Arial" font-size="12">Self-Hosted-Basic pool</text><text x="58" y="76" fill="#79aaff" font-family="Arial" font-size="11">Cache · publish results</text></g>
+    </g>
+  </g>
+  <text x="1132" y="625" fill="#64758b" font-family="Arial" font-size="12" text-anchor="end">PROJECT / 08</text>
+</svg>

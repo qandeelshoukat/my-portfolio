@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111b2a"/><stop offset="1" stop-color="#080e18"/></linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#17243a"/><stop offset="1" stop-color="#101827"/></linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#93baff"/><stop offset="1" stop-color="#5577b3"/></linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="16" stdDeviation="15" flood-color="#02050a" flood-opacity=".65"/></filter>
+  </defs>
+  <rect width="1200" height="675" rx="18" fill="url(#bg)"/>
+  <g stroke="#26364d" stroke-width="1" opacity=".38"><path d="M0 112H1200M0 224H1200M0 336H1200M0 448H1200M0 560H1200M150 0V675M300 0V675M450 0V675M600 0V675M750 0V675M900 0V675M1050 0V675"/></g>
+  <text x="68" y="75" fill="#edf4ff" font-family="Arial, sans-serif" font-size="31" font-weight="700">TFS TO AZURE DEVOPS MIGRATION</text>
+  <text x="68" y="103" fill="#8596af" font-family="Arial, sans-serif" font-size="14" letter-spacing="3">SOURCE CONTROL · WORK ITEMS · PROJECT STRUCTURE</text>
+
+  <g transform="translate(68 155)" filter="url(#shadow)">
+    <rect width="1064" height="405" rx="14" fill="#0b111b" stroke="#34485f"/>
+    <rect x="0" y="0" width="1064" height="48" rx="14" fill="#111927"/>
+    <text x="24" y="31" fill="#cbd7e8" font-family="Arial" font-size="13" font-weight="700">Enterprise Migration Workspace</text>
+    <circle cx="1006" cy="24" r="5" fill="#57c3a5"/><text x="1020" y="29" fill="#87a0b8" font-family="Arial" font-size="11">Validated</text>
+
+    <g transform="translate(28 82)">
+      <rect width="270" height="248" rx="12" fill="url(#panel)" stroke="#415a7a"/>
+      <text x="135" y="38" fill="#edf4ff" font-family="Arial" font-size="17" font-weight="700" text-anchor="middle">TEAM FOUNDATION SERVER</text>
+      <g font-family="Arial"><rect x="36" y="70" width="198" height="38" rx="7" fill="#1b2940" stroke="#536b8c"/><circle cx="58" cy="89" r="9" fill="#667da3"/><text x="76" y="94" fill="#a9c5ee" font-size="12">TFVC Repositories</text><rect x="36" y="118" width="198" height="38" rx="7" fill="#1b2940" stroke="#536b8c"/><circle cx="58" cy="137" r="9" fill="#667da3"/><text x="76" y="142" fill="#a9c5ee" font-size="12">Work Items &amp; Teams</text><rect x="36" y="166" width="198" height="38" rx="7" fill="#1b2940" stroke="#536b8c"/><circle cx="58" cy="185" r="9" fill="#667da3"/><text x="76" y="190" fill="#a9c5ee" font-size="12">History &amp; Changesets</text></g>
+    </g>
+
+    <g transform="translate(326 82)">
+      <rect width="412" height="248" rx="12" fill="#101826" stroke="#2d4058"/>
+      <text x="206" y="38" fill="#a9c5ee" font-family="Arial" font-size="14" font-weight="700" text-anchor="middle">MIGRATION TOOLCHAIN</text>
+      <g font-family="Arial"><rect x="30" y="68" width="352" height="42" rx="8" fill="#17253a" stroke="#4d6791"/><circle cx="54" cy="89" r="12" fill="url(#blue)"/><text x="78" y="94" fill="#edf4ff" font-size="13" font-weight="700">Git-TFS</text><text x="354" y="94" fill="#79aaff" font-size="11" text-anchor="end">TFVC → Git</text><rect x="30" y="120" width="352" height="42" rx="8" fill="#17253a" stroke="#4d6791"/><circle cx="54" cy="141" r="12" fill="#5874a3"/><text x="78" y="146" fill="#edf4ff" font-size="13" font-weight="700">Migration Tools</text><text x="354" y="146" fill="#79aaff" font-size="11" text-anchor="end">Data &amp; Structure</text><rect x="30" y="172" width="352" height="42" rx="8" fill="#17253a" stroke="#4d6791"/><circle cx="54" cy="193" r="12" fill="#3e5e86"/><text x="78" y="198" fill="#edf4ff" font-size="13" font-weight="700">XML Process Templates</text><text x="354" y="198" fill="#79aaff" font-size="11" text-anchor="end">Preserved</text></g>
+    </g>
+
+    <g transform="translate(766 82)">
+      <rect width="270" height="248" rx="12" fill="url(#panel)" stroke="#415a7a"/>
+      <text x="135" y="38" fill="#edf4ff" font-family="Arial" font-size="17" font-weight="700" text-anchor="middle">AZURE DEVOPS</text>
+      <g font-family="Arial"><rect x="36" y="70" width="198" height="38" rx="7" fill="#1b2940" stroke="#536b8c"/><circle cx="58" cy="89" r="9" fill="#57c3a5"/><text x="76" y="94" fill="#a9c5ee" font-size="12">Git Repositories</text><rect x="36" y="118" width="198" height="38" rx="7" fill="#1b2940" stroke="#536b8c"/><circle cx="58" cy="137" r="9" fill="#57c3a5"/><text x="76" y="142" fill="#a9c5ee" font-size="12">Boards &amp; Work Items</text><rect x="36" y="166" width="198" height="38" rx="7" fill="#1b2940" stroke="#536b8c"/><circle cx="58" cy="185" r="9" fill="#57c3a5"/><text x="76" y="190" fill="#a9c5ee" font-size="12">Teams &amp; Iterations</text></g>
+    </g>
+
+    <path d="M298 206H326" stroke="#79aaff" stroke-width="5"/><path d="M738 206H766" stroke="#79aaff" stroke-width="5"/><polygon points="326,206 316,199 316,213" fill="#79aaff"/><polygon points="766,206 756,199 756,213" fill="#79aaff"/>
+  </g>
+  <text x="1132" y="625" fill="#64758b" font-family="Arial" font-size="12" text-anchor="end">PROJECT / 03</text>
+</svg>
